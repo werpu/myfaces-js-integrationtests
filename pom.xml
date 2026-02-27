@@ -24,8 +24,8 @@
     <version>1.0-SNAPSHOT</version>
     <properties>
         <openwebbeans.version>2.0.27</openwebbeans.version>
-        <myfaces-version>4.0.1-SNAPSHOT</myfaces-version>
-        <java.source.version>1.8</java.source.version>
+        <myfaces-version>5.0.0-SNAPSHOT</myfaces-version>
+        <java.source.version>11</java.source.version>
         <maven-compiler-plugin.version>LATEST</maven-compiler-plugin.version>
         <webapp.name>TestScripts</webapp.name>
         <java.version>1.16</java.version>

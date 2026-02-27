@@ -9,9 +9,6 @@
         <module name="IntegrationJSTest" />
       </profile>
     </annotationProcessing>
-    <bytecodeTargetLevel>
-      <module name="IntegrationJSTest" target="9" />
-    </bytecodeTargetLevel>
   </component>
   <component name="TypeScriptCompiler">
     <option name="recompileOnChanges" value="true" />
